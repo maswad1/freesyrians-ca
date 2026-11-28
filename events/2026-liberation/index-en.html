@@ -139,12 +139,43 @@
 <input type="hidden" name="نوع التسجيل" value="قائمة خصم 10% للفعاليات القادمة"><input type="hidden" name="تاريخ التسجيل" id="discount-submission-date">
 <input type="text" name="_honey" class="event-hidden-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="event-form-fields">
-<div class="event-form-field"><label for="discount-first-name">First name</label><input id="discount-first-name" name="الاسم الأول" autocomplete="given-name" type="text" maxlength="80" placeholder="First name"></div>
-<div class="event-form-field"><label for="discount-last-name">Last name</label><input id="discount-last-name" name="اسم العائلة" autocomplete="family-name" type="text" maxlength="80" placeholder="Last name"></div>
+<div class="event-form-field"><label for="discount-first-name">First name <span class="event-required">*</span></label><input id="discount-first-name" name="الاسم الأول" autocomplete="given-name" type="text" maxlength="80" placeholder="First name" required></div>
+<div class="event-form-field"><label for="discount-last-name">Last name <span class="event-required">*</span></label><input id="discount-last-name" name="اسم العائلة" autocomplete="family-name" type="text" maxlength="80" placeholder="Last name" required></div>
 <div class="event-form-field"><label for="discount-email">Email <span class="event-required">*</span></label><input id="discount-email" name="email" autocomplete="email" type="email" inputmode="email" maxlength="254" required placeholder="name@example.com" dir="ltr"></div>
 <div class="event-form-field"><label for="discount-phone">Phone number <span class="event-required">*</span></label><input id="discount-phone" name="رقم الهاتف" autocomplete="tel" type="tel" inputmode="tel" maxlength="35" required placeholder="+1 (___) ___-____" dir="ltr"></div>
 <div class="event-form-field"><label for="discount-date">Submission date (automatic)</label><input id="discount-date" type="text" readonly aria-readonly="true" placeholder="Today's date" dir="ltr"></div>
-<div class="event-form-field event-form-wide"><label for="discount-comments">Comments (optional)</label><textarea id="discount-comments" name="التعليقات" rows="4" maxlength="1500" placeholder="Suggestions for future events?"></textarea></div></div>
+
+              <div class="event-form-field event-form-wide event-survey">
+                <h3>Your Preferences for Future Events</h3>
+                <p class="event-survey-intro">Help us plan future celebrations. You can change any answer, or leave the preselected “No preference” option.</p>
+                <fieldset class="event-survey-question">
+                  <legend>1. For future social gatherings, what type of arrangement would you prefer?</legend>
+                  <div class="event-survey-options">
+                    <label class="event-survey-choice"><input type="radio" name="Social gathering preference" value="Mixed-gender gatherings (men and women together)"><span>Mixed-gender gatherings (men and women together)</span></label>
+                    <label class="event-survey-choice"><input type="radio" name="Social gathering preference" value="Separate areas for men and women"><span>Separate areas for men and women</span></label>
+                    <label class="event-survey-choice"><input type="radio" name="Social gathering preference" value="No preference" checked><span>No preference</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="event-survey-question">
+                  <legend>2. For future events, what would you prefer regarding food and ticket prices?</legend>
+                  <div class="event-survey-options">
+                    <label class="event-survey-choice"><input type="radio" name="Food and ticket price preference" value="Keep the same amount of food and ticket price"><span>Keep the same amount of food and ticket price</span></label>
+                    <label class="event-survey-choice"><input type="radio" name="Food and ticket price preference" value="Offer more food at a higher ticket price"><span>Offer more food at a higher ticket price</span></label>
+                    <label class="event-survey-choice"><input type="radio" name="Food and ticket price preference" value="No preference" checked><span>No preference</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="event-survey-question">
+                  <legend>3. For future events, what type of music program would you prefer?</legend>
+                  <div class="event-survey-options">
+                    <label class="event-survey-choice"><input type="radio" name="Music program preference" value="Similar to this event: about 80% revolutionary songs and 20% traditional songs"><span>Similar to this event: about 80% revolutionary songs and 20% traditional songs</span></label>
+                    <label class="event-survey-choice"><input type="radio" name="Music program preference" value="Equal mix: 50% revolutionary songs and 50% traditional songs"><span>Equal mix: 50% revolutionary songs and 50% traditional songs</span></label>
+                    <label class="event-survey-choice"><input type="radio" name="Music program preference" value="Revolutionary songs only"><span>Revolutionary songs only</span></label>
+                    <label class="event-survey-choice"><input type="radio" name="Music program preference" value="Nasheeds only (religious devotional chants), no songs"><span>Nasheeds only (religious devotional chants), no songs</span></label>
+                    <label class="event-survey-choice"><input type="radio" name="Music program preference" value="No preference" checked><span>No preference</span></label>
+                  </div>
+                </fieldset>
+              </div>
+              <div class="event-form-field event-form-wide"><label for="discount-comments">Comments (optional)</label><textarea id="discount-comments" name="التعليقات" rows="4" maxlength="1500" placeholder="Suggestions for future events?"></textarea></div></div>
 <label class="event-form-consent"><input type="checkbox" name="الموافقة على إرسال أخبار وخصومات الفعاليات" value="نعم" required><span>I agree to receive emails from Free Syrians about upcoming events and 10% discounts. I understand that I can ask to stop these emails at any time. <span class="event-required">*</span></span></label>
 <p class="event-form-privacy">We use your information to contact you about events and offers you agree to receive; we will not publish your information. You may request removal of your details by emailing <a href="mailto:info@freesyrians.ca">info@freesyrians.ca</a>.</p>
 <div class="event-form-footer"><button class="event-button event-form-submit" type="submit">Submit Registration</button>

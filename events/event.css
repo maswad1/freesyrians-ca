@@ -237,3 +237,15 @@ body.event-site{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Ari
 .event-sponsor-map:hover,.event-sponsor-map:focus-visible{text-decoration:underline}
 .event-sponsor-address{margin-top:9px;color:#60736a;font-size:.85rem;line-height:1.5;font-style:normal;unicode-bidi:plaintext}
 .event-sponsor-logo-link:focus-visible{outline:2px solid #13734e;outline-offset:3px}
+
+/* Future-events preference questionnaire */
+.event-survey{gap:12px;margin-top:6px}
+.event-survey h3{margin:0;color:#185039;font-size:1.25rem}
+.event-survey-intro{margin:0 0 4px;color:#5a7064}
+.event-survey-question{min-width:0;margin:0;padding:16px 18px 18px;border:1px solid #d4e3d8;border-radius:12px;background:#fafcfb}
+.event-survey-question legend{padding:0 4px;color:#244739;font-weight:750;line-height:1.6;max-width:100%}
+.event-survey-options{display:grid;gap:8px}
+.event-survey .event-survey-choice{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55;font-weight:500;color:#233e31}
+.event-survey .event-survey-choice input[type="radio"]{width:18px;height:18px;min-height:0;flex:none;padding:0;margin:3px 0 0;accent-color:#0e714b}
+.event-survey-choice span{flex:1}
+@media(max-width:620px){.event-survey-question{padding:13px 12px 15px}}

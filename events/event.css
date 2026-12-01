@@ -252,7 +252,7 @@ body.event-site{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Ari
 
 
 /* Estimated clock-time badges for the running concert schedule */
-.event-song-visible .song-end-clock{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-size:.83rem;font-weight:850;font-variant-numeric:tabular-nums;border-radius:8px;background:#eaf3ee;border:1px solid #cbded3;color:#12563d;padding:5px 9px}
-.event-song-visible .song-line.break .song-end-clock{background:#d6e7fc;border-color:#aac6ec;color:#244f82}
-.event-song-visible .song-line.speech .song-end-clock{background:#fff0bb;border-color:#ebd58b;color:#75540b}
-@media(max-width:640px){.event-song-visible .song-end-clock{font-size:.81rem}}
+.event-song-visible .song-start-clock{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-size:.83rem;font-weight:850;font-variant-numeric:tabular-nums;border-radius:8px;background:#eaf3ee;border:1px solid #cbded3;color:#12563d;padding:5px 9px}
+.event-song-visible .song-line.break .song-start-clock{background:#d6e7fc;border-color:#aac6ec;color:#244f82}
+.event-song-visible .song-line.speech .song-start-clock{background:#fff0bb;border-color:#ebd58b;color:#75540b}
+@media(max-width:640px){.event-song-visible .song-start-clock{font-size:.81rem}}

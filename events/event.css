@@ -256,3 +256,29 @@ body.event-site{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Ari
 .event-song-visible .song-line.break .song-start-clock{background:#d6e7fc;border-color:#aac6ec;color:#244f82}
 .event-song-visible .song-line.speech .song-start-clock{background:#fff0bb;border-color:#ebd58b;color:#75540b}
 @media(max-width:640px){.event-song-visible .song-start-clock{font-size:.81rem}}
+
+/* Concert run-of-show: independent start time, activity, duration and video columns */
+.event-song-visible .event-song-column-head,
+.event-song-visible .event-program-table .song-line{display:grid;grid-template-columns:102px minmax(0,1fr) 96px 90px;column-gap:12px;align-items:center}
+.event-song-visible .event-song-column-head{padding:12px 13px 9px;background:#edf3ef;color:#3a5e4a;font-size:.82rem;font-weight:800;border-radius:9px;margin-top:10px}
+.event-song-visible .event-program-table .song-line{padding:12px;border-bottom:1px solid #e5ede7}
+.event-song-visible .event-program-table .song-name{min-width:0;display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.event-song-visible .event-program-table .song-name strong{flex:0 1 auto;overflow-wrap:anywhere;line-height:1.45}
+.event-song-visible .event-program-table .song-kind{white-space:nowrap;flex-shrink:0}
+.event-song-visible .event-program-table .song-duration{display:inline-flex;justify-content:center;white-space:nowrap;background:#f0f5f1;border:1px solid #d5e2d8;padding:5px 9px;border-radius:8px;font-size:.86rem;font-weight:800;color:#355a45;font-variant-numeric:tabular-nums}
+.event-song-visible .event-program-table .song-video a{display:inline-block;white-space:nowrap;color:#106343;font-size:.85rem;font-weight:750;text-decoration:underline}
+.event-song-visible .event-program-table .song-line.speech .song-duration{background:#fff2c1;border-color:#e9d08b}
+.event-song-visible .event-program-table .song-line.break .song-duration{background:#d9e8fc;border-color:#b3ccec}
+@media(max-width:700px){
+ .event-song-visible .event-song-column-head,
+ .event-song-visible .event-program-table .song-line{grid-template-columns:76px minmax(0,1fr) 68px;column-gap:7px}
+ .event-song-visible .event-song-column-head span:last-child{display:none}
+ .event-song-visible .event-program-table .song-line{padding:10px 5px;row-gap:5px}
+ .event-song-visible .event-program-table .song-start-clock{font-size:.78rem;padding:5px 6px}
+ .event-song-visible .event-program-table .song-duration{padding:5px 3px;font-size:.76rem}
+ .event-song-visible .event-program-table .song-name{gap:5px}
+ .event-song-visible .event-program-table .song-kind{font-size:.72rem;padding:3px 5px}
+ .event-song-visible .event-program-table .song-video{grid-column:2 / 4;grid-row:auto}
+ .event-song-visible .event-program-table .song-video:empty{display:none}
+ .event-song-visible .event-song-column-head{padding:8px 5px}
+}

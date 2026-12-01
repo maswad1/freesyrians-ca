@@ -282,3 +282,16 @@ body.event-site{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Ari
  .event-song-visible .event-program-table .song-video:empty{display:none}
  .event-song-visible .event-song-column-head{padding:8px 5px}
 }
+
+
+/* Keep break time and 15-minute duration visible across all viewport widths */
+.event-song-visible .event-program-table .song-line.break .song-duration{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ min-width:56px;
+ visibility:visible;
+ opacity:1;
+ font-weight:900;
+}
+.event-song-visible .event-program-table .song-line.break .song-name strong{font-weight:850}
